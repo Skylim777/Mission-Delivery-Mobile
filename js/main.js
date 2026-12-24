@@ -44,7 +44,7 @@ function drawTitle() {
   ctx.drawImage(sprite('haruW', 'right', 1 + (t >> 4 & 1)), 136, 172); ctx.drawImage(giftBox(.55), 156, 176 + (t >> 4 & 1)); drawSnow(60);
   const L = 'デリバリー大作戦', y0 = 26; [...L].forEach((c, i) => { const x = 34 + i * 32, y = y0 + Math.sin(t / 24 + i * .7) * 2, col = i % 2 ? '#fff6e2' : '#ff6a6a'; for (const [a, b] of [[-2, 0], [2, 0], [0, -2], [0, 3], [2, 2], [-2, 2]]) T(c, x + a, y + b, '#5a1a30', 32); T(c, x, y, col, 32); });
   R(26, 72, 268, 17, '#b5384c'); R(20, 75, 6, 17, '#7a2036'); R(294, 75, 6, 17, '#7a2036'); T('～クリスマスまでにプレゼントを入手して届けよう～', 160, 75, '#fff', SM, 1);
-  if (!standalone()) T('ホーム画面に追加すると 全画面で遊べます', 160, 207, '#4a5672', SM, 1);
+  if (!standalone() && document.querySelector('link[rel=manifest]')) T('ホーム画面に追加すると 全画面で遊べます', 160, 207, '#4a5672', SM, 1);
 }
 async function toTitle() {
   reset(); Game.mode = 'title'; Game.fade = 1; Game.fadeC = '#000'; Snd.play('title'); await fade(0, 24);

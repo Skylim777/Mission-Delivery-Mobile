@@ -1,5 +1,5 @@
 // tools/build.mjs が作るファイル。直接編集しない
-const PREFIX = 'delivery-mobile-', CACHE = PREFIX + '58f216daf6cc';
+const PREFIX = 'delivery-mobile-', CACHE = PREFIX + '4fd1839fd42f';
 const FILES = [
   "./",
   "manifest.webmanifest",
