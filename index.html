@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<title>デリバリー大作戦 スマホ版</title>
+<meta name="description" content="クリスマスまでにプレゼントを入手して届けよう。スマホで遊ぶ2D RPG。">
+<meta name="theme-color" content="#0b0a16">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="デリバリー">
+<meta name="format-detection" content="telephone=no">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="stylesheet" href="assets/font.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="app" data-state="tap">
+  <canvas id="game" width="960" height="672" aria-label="デリバリー大作戦 ゲーム画面"></canvas>
+  <div id="panel">
+    <div id="zone"><div id="stick"><i></i></div></div>
+    <button id="btnM" type="button">メニュー</button>
+    <button id="btnA" type="button">はなす</button>
+    <div id="hint"></div>
+    <div id="sheet" role="menu"></div>
+  </div>
+  <form id="names" hidden autocomplete="off"></form>
+</div>
+<script src="js/core.js"></script>
+<script src="js/audio.js"></script>
+<script src="js/people.js"></script>
+<script src="js/enemies.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/scenery.js"></script>
+<script src="js/field.js"></script>
+<script src="js/battle.js"></script>
+<script src="js/maps.js"></script>
+<script src="js/movies.js"></script>
+<script src="js/story.js"></script>
+<script src="js/touch.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
